@@ -1,0 +1,9 @@
+{
+  "parent": "block/framing_outer_stairs",
+  "textures": {
+    "bottom": "block/tan_framing",
+    "top": "block/tan_framing",
+    "side": "block/tan_framing",
+    "particle": "block/tan_framing"
+  }
+}

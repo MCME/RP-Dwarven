@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "block/pale_framing"
+      },
+      {
+        "model": "block/pale_framing_2"
+      },
+      {
+        "model": "block/pale_framing_3"
+      }
+    ]
+  }
+}

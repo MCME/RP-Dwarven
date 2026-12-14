@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "block/dark_gray_framing"
+      },
+      {
+        "model": "block/tuff_bricks_2"
+      },
+      {
+        "model": "block/tuff_bricks_3"
+      }
+    ]
+  }
+}

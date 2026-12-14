@@ -1,0 +1,9 @@
+{
+  "parent": "block/framing_outer_stairs",
+  "textures": {
+    "bottom": "block/light_gray_framing_2",
+    "top": "block/light_gray_framing_2",
+    "side": "block/light_gray_framing_2",
+    "particle": "block/light_gray_framing_2"
+  }
+}
