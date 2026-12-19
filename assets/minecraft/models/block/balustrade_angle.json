@@ -4,7 +4,8 @@
 	"ambientocclusion": false,
 	"texture_size": [48, 48],
 	"textures": {
-		"1": "block/mud_brick_composite"
+		"1": "block/mud_brick_composite",
+		"particle": "#1"
 	},
 	"elements": [
 		{
