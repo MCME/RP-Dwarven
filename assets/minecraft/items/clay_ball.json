@@ -2794,20 +2794,6 @@
                 }
             },
             {
-                "threshold": 399,
-                "model": {
-                    "type": "model",
-                    "model": "block/red_mushroom_block_esud"
-                }
-            },
-            {
-                "threshold": 400,
-                "model": {
-                    "type": "model",
-                    "model": "block/red_mushroom_block_esu"
-                }
-            },
-            {
                 "threshold": 401,
                 "model": {
                     "type": "model",
