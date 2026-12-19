@@ -1,0 +1,6 @@
+{
+  "parent": "block/framing_trapdoor_open",
+  "textures": {
+    "texture": "block/orange_framing"
+  }
+}

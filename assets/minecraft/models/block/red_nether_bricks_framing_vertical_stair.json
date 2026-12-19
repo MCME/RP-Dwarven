@@ -1,0 +1,6 @@
+{
+  "parent": "block/framing_side_stairs",
+  "textures": {
+    "side": "block/light_gray_framing"
+  }
+}

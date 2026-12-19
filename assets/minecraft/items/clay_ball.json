@@ -4452,263 +4452,508 @@
                     "model": "block/cage"
                 }
             },
-			{
+            {
                 "threshold": 636,
                 "model": {
                     "type": "model",
                     "model": "block/pillar_top_tuff_half"
                 }
             },
-			{
+            {
                 "threshold": 637,
                 "model": {
                     "type": "model",
                     "model": "block/polished_tuff_wall_nsew"
                 }
             },
-			{
+            {
                 "threshold": 638,
                 "model": {
                     "type": "model",
                     "model": "block/pillar_bottom_polished_tuff"
                 }
             },
-			{
+            {
                 "threshold": 639,
                 "model": {
                     "type": "model",
                     "model": "block/pillar_top_tuff"
                 }
             },
-			{
+            {
                 "threshold": 640,
                 "model": {
                     "type": "model",
                     "model": "block/pillar_top_tuff_2"
                 }
             },
-			{
+            {
                 "threshold": 641,
                 "model": {
                     "type": "model",
                     "model": "block/polished_tuff_h_wedge"
                 }
             },
-			{
+            {
                 "threshold": 642,
                 "model": {
                     "type": "model",
                     "model": "block/polished_tuff_n"
                 }
             },
-			{
+            {
                 "threshold": 643,
                 "model": {
                     "type": "model",
                     "model": "block/polished_tuff_corner"
                 }
             },
-			{
+            {
                 "threshold": 644,
                 "model": {
                     "type": "model",
                     "model": "block/polished_tuff_wall_ne"
                 }
             },
-			{
+            {
                 "threshold": 645,
                 "model": {
                     "type": "model",
                     "model": "block/polished_tuff_wall_n"
                 }
             },
-			{
+            {
                 "threshold": 646,
                 "model": {
                     "type": "model",
                     "model": "block/polished_tuff_wall"
                 }
             },
-			{
+            {
                 "threshold": 647,
                 "model": {
                     "type": "model",
                     "model": "item/polished_tuff_wall_arch"
                 }
             },
-			{
+            {
                 "threshold": 648,
                 "model": {
                     "type": "model",
                     "model": "block/polished_tuff_wall_wedge"
                 }
             },
-			{
+            {
                 "threshold": 649,
                 "model": {
                     "type": "model",
                     "model": "block/mangrove_trapdoor_polished_tuff"
                 }
             },
-			{
+            {
                 "threshold": 650,
                 "model": {
                     "type": "model",
                     "model": "item/polished_tuff_trapdoor"
                 }
             },
-			{
+            {
                 "threshold": 651,
                 "model": {
                     "type": "model",
                     "model": "block/rim_tuff"
                 }
             },
-			{
+            {
                 "threshold": 652,
                 "model": {
                     "type": "model",
                     "model": "block/pillar_half_tuff_3"
                 }
             },
-			{
+            {
                 "threshold": 653,
                 "model": {
                     "type": "model",
                     "model": "block/pillar_top_tuff_half"
                 }
             },
-			{
+            {
                 "threshold": 654,
                 "model": {
                     "type": "model",
                     "model": "block/pillar_half_tuff_2"
                 }
             },
-			{
+            {
                 "threshold": 655,
                 "model": {
                     "type": "model",
                     "model": "block/pillar_half_tuff"
                 }
             },
-			{
+            {
                 "threshold": 656,
                 "model": {
                     "type": "model",
                     "model": "block/thin_slab_pillar_tuff"
                 }
             },
-			{
+            {
                 "threshold": 657,
                 "model": {
                     "type": "model",
                     "model": "block/thin_slab_pillar_tuff_2"
                 }
             },
-			{
+            {
                 "threshold": 658,
                 "model": {
                     "type": "model",
                     "model": "block/thin_slab_pillar_tuff_3"
                 }
             },
-			{
+            {
                 "threshold": 659,
                 "model": {
                     "type": "model",
                     "model": "block/rim_tuff_down"
                 }
             },
-			{
+            {
                 "threshold": 660,
                 "model": {
                     "type": "model",
                     "model": "block/pillar_top_tuff_thin"
                 }
             },
-			{
+            {
                 "threshold": 661,
                 "model": {
                     "type": "model",
                     "model": "block/vertical_slab_white_terracotta"
                 }
             },
-			{
+            {
                 "threshold": 662,
                 "model": {
                     "type": "model",
                     "model": "block/vertical_slab_light_blue_terracotta"
                 }
             },
-			{
+            {
                 "threshold": 663,
                 "model": {
                     "type": "model",
                     "model": "block/vertical_slab_orange_terracotta"
                 }
             },
-			{
+            {
                 "threshold": 664,
                 "model": {
                     "type": "model",
                     "model": "block/vertical_slab_purple_concrete"
                 }
             },
-			{
+            {
                 "threshold": 665,
                 "model": {
                     "type": "model",
                     "model": "block/vertical_slab_magenta_terracotta"
                 }
             },
-			{
+            {
                 "threshold": 666,
                 "model": {
                     "type": "model",
                     "model": "block/white_terracotta_slab"
                 }
             },
-			{
+            {
                 "threshold": 667,
                 "model": {
                     "type": "model",
                     "model": "block/magenta_terracotta_slab"
                 }
             },
-			{
+            {
                 "threshold": 668,
                 "model": {
                     "type": "model",
                     "model": "block/vertical_stairs_white_terracotta"
                 }
             },
-			{
+            {
                 "threshold": 669,
                 "model": {
                     "type": "model",
                     "model": "block/vertical_stairs_magenta_terracotta"
                 }
             },
-			{
+            {
                 "threshold": 670,
                 "model": {
                     "type": "model",
                     "model": "block/vertical_stairs_orange_terracotta"
                 }
             },
-			{
+            {
                 "threshold": 671,
                 "model": {
                     "type": "model",
                     "model": "block/vertical_stairs_light_blue_terracotta"
                 }
             },
-			{
+            {
                 "threshold": 672,
                 "model": {
                     "type": "model",
                     "model": "block/vertical_stairs_purple_concrete"
+                }
+            },
+            {
+                "threshold": 673,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_end_stone_bricks"
+                }
+            },
+            {
+                "threshold": 674,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_end_stone_bricks_bottom"
+                }
+            },
+            {
+                "threshold": 675,
+                "model": {
+                    "type": "model",
+                    "model": "block/end_stone_bricks_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 676,
+                "model": {
+                    "type": "model",
+                    "model": "block/end_stone_bricks_framing_vertical_stair"
+                }
+            },
+            {
+                "threshold": 677,
+                "model": {
+                    "type": "model",
+                    "model": "block/end_stone_bricks_framing_pillar"
+                }
+            },
+            {
+                "threshold": 678,
+                "model": {
+                    "type": "model",
+                    "model": "block/end_stone_bricks_framing_pillar_side"
+                }
+            },
+            {
+                "threshold": 679,
+                "model": {
+                    "type": "model",
+                    "model": "block/end_stone_bricks_framing_fancy_pillar"
+                }
+            },
+            {
+                "threshold": 680,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_sulfur_bricks"
+                }
+            },
+            {
+                "threshold": 681,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_sulfur_bricks_bottom"
+                }
+            },
+            {
+                "threshold": 682,
+                "model": {
+                    "type": "model",
+                    "model": "block/sulfur_bricks_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 683,
+                "model": {
+                    "type": "model",
+                    "model": "block/sulfur_bricks_framing_vertical_stair"
+                }
+            },
+            {
+                "threshold": 684,
+                "model": {
+                    "type": "model",
+                    "model": "block/sulfur_bricks_framing_pillar"
+                }
+            },
+            {
+                "threshold": 685,
+                "model": {
+                    "type": "model",
+                    "model": "block/sulfur_bricks_framing_pillar_side"
+                }
+            },
+            {
+                "threshold": 686,
+                "model": {
+                    "type": "model",
+                    "model": "block/sulfur_bricks_framing_fancy_pillar"
+                }
+            },
+            {
+                "threshold": 687,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_resin_bricks"
+                }
+            },
+            {
+                "threshold": 688,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_resin_bricks_bottom"
+                }
+            },
+            {
+                "threshold": 689,
+                "model": {
+                    "type": "model",
+                    "model": "block/resin_bricks_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 690,
+                "model": {
+                    "type": "model",
+                    "model": "block/resin_bricks_framing_vertical_stair"
+                }
+            },
+            {
+                "threshold": 691,
+                "model": {
+                    "type": "model",
+                    "model": "block/resin_bricks_framing_pillar"
+                }
+            },
+            {
+                "threshold": 692,
+                "model": {
+                    "type": "model",
+                    "model": "block/resin_bricks_framing_pillar_side"
+                }
+            },
+            {
+                "threshold": 693,
+                "model": {
+                    "type": "model",
+                    "model": "block/resin_bricks_framing_fancy_pillar"
+                }
+            },
+            {
+                "threshold": 694,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_red_nether_bricks"
+                }
+            },
+            {
+                "threshold": 695,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_red_nether_bricks_bottom"
+                }
+            },
+            {
+                "threshold": 696,
+                "model": {
+                    "type": "model",
+                    "model": "block/red_nether_bricks_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 697,
+                "model": {
+                    "type": "model",
+                    "model": "block/red_nether_bricks_framing_vertical_stair"
+                }
+            },
+            {
+                "threshold": 698,
+                "model": {
+                    "type": "model",
+                    "model": "block/red_nether_bricks_framing_pillar"
+                }
+            },
+            {
+                "threshold": 699,
+                "model": {
+                    "type": "model",
+                    "model": "block/red_nether_bricks_framing_pillar_side"
+                }
+            },
+            {
+                "threshold": 700,
+                "model": {
+                    "type": "model",
+                    "model": "block/red_nether_bricks_framing_fancy_pillar"
+                }
+            },
+            {
+                "threshold": 701,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_tuff_bricks"
+                }
+            },
+            {
+                "threshold": 702,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_tuff_bricks_bottom"
+                }
+            },
+            {
+                "threshold": 703,
+                "model": {
+                    "type": "model",
+                    "model": "block/tuff_bricks_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 704,
+                "model": {
+                    "type": "model",
+                    "model": "block/tuff_bricks_framing_vertical_stair"
+                }
+            },
+            {
+                "threshold": 705,
+                "model": {
+                    "type": "model",
+                    "model": "block/tuff_bricks_framing_pillar"
+                }
+            },
+            {
+                "threshold": 706,
+                "model": {
+                    "type": "model",
+                    "model": "block/tuff_bricks_framing_pillar_side"
+                }
+            },
+            {
+                "threshold": 707,
+                "model": {
+                    "type": "model",
+                    "model": "block/tuff_bricks_framing_fancy_pillar"
                 }
             }
         ]

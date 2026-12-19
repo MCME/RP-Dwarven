@@ -1,0 +1,6 @@
+{
+  "parent": "block/framing_trapdoor_bottom",
+  "textures": {
+    "texture": "block/dark_gray_framing"
+  }
+}

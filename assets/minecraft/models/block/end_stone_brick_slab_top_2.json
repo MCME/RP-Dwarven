@@ -1,0 +1,9 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "bottom": "block/pale_framing_2",
+    "top": "block/pale_framing_2",
+    "side": "block/pale_framing_2",
+    "particle": "block/pale_framing_2"
+  }
+}
