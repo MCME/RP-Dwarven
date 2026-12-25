@@ -4941,6 +4941,1014 @@
                     "type": "model",
                     "model": "block/tuff_bricks_framing_fancy_pillar"
                 }
+            },
+            {
+                "threshold": 708,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_balustrade"
+                }
+            },
+            {
+                "threshold": 709,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_wedge"
+                }
+            },
+            {
+                "threshold": 710,
+                "model": {
+                    "type": "model",
+                    "model": "item/orange_framing_upper_wedge"
+                }
+            },
+            {
+                "threshold": 711,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_pillar_diagonal"
+                }
+            },
+            {
+                "threshold": 712,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_diagonal"
+                }
+            },
+            {
+                "threshold": 714,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_balustrade"
+                }
+            },
+            {
+                "threshold": 715,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_wedge"
+                }
+            },
+            {
+                "threshold": 716,
+                "model": {
+                    "type": "model",
+                    "model": "item/dark_gray_framing_upper_wedge"
+                }
+            },
+            {
+                "threshold": 717,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_pillar_diagonal"
+                }
+            },
+            {
+                "threshold": 718,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_diagonal"
+                }
+            },
+            {
+                "threshold": 720,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_balustrade"
+                }
+            },
+            {
+                "threshold": 721,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_wedge"
+                }
+            },
+            {
+                "threshold": 722,
+                "model": {
+                    "type": "model",
+                    "model": "item/pale_framing_upper_wedge"
+                }
+            },
+            {
+                "threshold": 723,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_pillar_diagonal"
+                }
+            },
+            {
+                "threshold": 724,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_diagonal"
+                }
+            },
+            {
+                "threshold": 726,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_balustrade"
+                }
+            },
+            {
+                "threshold": 727,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_wedge"
+                }
+            },
+            {
+                "threshold": 728,
+                "model": {
+                    "type": "model",
+                    "model": "item/tan_framing_upper_wedge"
+                }
+            },
+            {
+                "threshold": 729,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_pillar_diagonal"
+                }
+            },
+            {
+                "threshold": 730,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_diagonal"
+                }
+            },
+            {
+                "threshold": 732,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_balustrade"
+                }
+            },
+            {
+                "threshold": 733,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_wedge"
+                }
+            },
+            {
+                "threshold": 734,
+                "model": {
+                    "type": "model",
+                    "model": "item/light_gray_framing_upper_wedge"
+                }
+            },
+            {
+                "threshold": 735,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_pillar_diagonal"
+                }
+            },
+            {
+                "threshold": 736,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_diagonal"
+                }
+            },
+            {
+                "threshold": 738,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_rim"
+                }
+            },
+            {
+                "threshold": 739,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_rim_down"
+                }
+            },
+            {
+                "threshold": 740,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_pillar_half_1"
+                }
+            },
+            {
+                "threshold": 741,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_pillar_half_2"
+                }
+            },
+            {
+                "threshold": 742,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_pillar_half_3"
+                }
+            },
+            {
+                "threshold": 743,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_pillar_thin_1"
+                }
+            },
+            {
+                "threshold": 744,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_pillar_thin_2"
+                }
+            },
+            {
+                "threshold": 745,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_pillar_thin_3"
+                }
+            },
+            {
+                "threshold": 746,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_capital_half"
+                }
+            },
+            {
+                "threshold": 747,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_capital_thin"
+                }
+            },
+            {
+                "threshold": 748,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_column_top_2"
+                }
+            },
+            {
+                "threshold": 749,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_column_top"
+                }
+            },
+            {
+                "threshold": 750,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_column_bottom"
+                }
+            },
+            {
+                "threshold": 751,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_rim"
+                }
+            },
+            {
+                "threshold": 752,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_rim_down"
+                }
+            },
+            {
+                "threshold": 753,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_pillar_half_1"
+                }
+            },
+            {
+                "threshold": 754,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_pillar_half_2"
+                }
+            },
+            {
+                "threshold": 755,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_pillar_half_3"
+                }
+            },
+            {
+                "threshold": 756,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_pillar_thin_1"
+                }
+            },
+            {
+                "threshold": 757,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_pillar_thin_2"
+                }
+            },
+            {
+                "threshold": 758,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_pillar_thin_3"
+                }
+            },
+            {
+                "threshold": 759,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_capital_half"
+                }
+            },
+            {
+                "threshold": 760,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_capital_thin"
+                }
+            },
+            {
+                "threshold": 761,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_column_top_2"
+                }
+            },
+            {
+                "threshold": 762,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_column_top"
+                }
+            },
+            {
+                "threshold": 763,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_column_bottom"
+                }
+            },
+            {
+                "threshold": 764,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_rim"
+                }
+            },
+            {
+                "threshold": 765,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_rim_down"
+                }
+            },
+            {
+                "threshold": 766,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_pillar_half_1"
+                }
+            },
+            {
+                "threshold": 767,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_pillar_half_2"
+                }
+            },
+            {
+                "threshold": 768,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_pillar_half_3"
+                }
+            },
+            {
+                "threshold": 769,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_pillar_thin_1"
+                }
+            },
+            {
+                "threshold": 770,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_pillar_thin_2"
+                }
+            },
+            {
+                "threshold": 771,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_pillar_thin_3"
+                }
+            },
+            {
+                "threshold": 772,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_capital_half"
+                }
+            },
+            {
+                "threshold": 773,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_capital_thin"
+                }
+            },
+            {
+                "threshold": 774,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_column_top_2"
+                }
+            },
+            {
+                "threshold": 775,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_column_top"
+                }
+            },
+            {
+                "threshold": 776,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_column_bottom"
+                }
+            },
+            {
+                "threshold": 777,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_rim"
+                }
+            },
+            {
+                "threshold": 778,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_rim_down"
+                }
+            },
+            {
+                "threshold": 779,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_pillar_half_1"
+                }
+            },
+            {
+                "threshold": 780,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_pillar_half_2"
+                }
+            },
+            {
+                "threshold": 781,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_pillar_half_3"
+                }
+            },
+            {
+                "threshold": 782,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_pillar_thin_1"
+                }
+            },
+            {
+                "threshold": 783,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_pillar_thin_2"
+                }
+            },
+            {
+                "threshold": 784,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_pillar_thin_3"
+                }
+            },
+            {
+                "threshold": 785,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_capital_half"
+                }
+            },
+            {
+                "threshold": 786,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_capital_thin"
+                }
+            },
+            {
+                "threshold": 787,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_column_top_2"
+                }
+            },
+            {
+                "threshold": 788,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_column_top"
+                }
+            },
+            {
+                "threshold": 789,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_column_bottom"
+                }
+            },
+            {
+                "threshold": 790,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_rim"
+                }
+            },
+            {
+                "threshold": 791,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_rim_down"
+                }
+            },
+            {
+                "threshold": 792,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_pillar_half_1"
+                }
+            },
+            {
+                "threshold": 793,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_pillar_half_2"
+                }
+            },
+            {
+                "threshold": 794,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_pillar_half_3"
+                }
+            },
+            {
+                "threshold": 795,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_pillar_thin_1"
+                }
+            },
+            {
+                "threshold": 796,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_pillar_thin_2"
+                }
+            },
+            {
+                "threshold": 797,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_pillar_thin_3"
+                }
+            },
+            {
+                "threshold": 798,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_capital_half"
+                }
+            },
+            {
+                "threshold": 799,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_capital_thin"
+                }
+            },
+            {
+                "threshold": 800,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_column_top_2"
+                }
+            },
+            {
+                "threshold": 801,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_column_top"
+                }
+            },
+            {
+                "threshold": 802,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_column_bottom"
+                }
+            },
+            {
+                "threshold": 803,
+                "model": {
+                    "type": "model",
+                    "model": "block/blue_sandstone_tall_wedge"
+                }
+            },
+            {
+                "threshold": 804,
+                "model": {
+                    "type": "model",
+                    "model": "block/blue_sandstone_tallest_wedge"
+                }
+            },
+            {
+                "threshold": 805,
+                "model": {
+                    "type": "model",
+                    "model": "block/sandstone_tall_wedge"
+                }
+            },
+            {
+                "threshold": 806,
+                "model": {
+                    "type": "model",
+                    "model": "block/sandstone_tallest_wedge"
+                }
+            },
+            {
+                "threshold": 807,
+                "model": {
+                    "type": "model",
+                    "model": "block/sandstone_architrave_quarter"
+                }
+            },
+            {
+                "threshold": 808,
+                "model": {
+                    "type": "model",
+                    "model": "item/sandstone_architrave_bottom_quarter"
+                }
+            },
+            {
+                "threshold": 809,
+                "model": {
+                    "type": "model",
+                    "model": "block/sandstone_architrave_45"
+                }
+            },
+            {
+                "threshold": 810,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_tall_wedge"
+                }
+            },
+            {
+                "threshold": 811,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_tallest_wedge"
+                }
+            },
+            {
+                "threshold": 812,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_architrave_quarter"
+                }
+            },
+            {
+                "threshold": 813,
+                "model": {
+                    "type": "model",
+                    "model": "item/pale_framing_architrave_bottom_quarter"
+                }
+            },
+            {
+                "threshold": 814,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_framing_architrave_45"
+                }
+            },
+            {
+                "threshold": 815,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_tall_wedge"
+                }
+            },
+            {
+                "threshold": 816,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_tallest_wedge"
+                }
+            },
+            {
+                "threshold": 817,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_architrave_quarter"
+                }
+            },
+            {
+                "threshold": 818,
+                "model": {
+                    "type": "model",
+                    "model": "item/light_gray_framing_architrave_bottom_quarter"
+                }
+            },
+            {
+                "threshold": 819,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_gray_framing_architrave_45"
+                }
+            },
+            {
+                "threshold": 820,
+                "model": {
+                    "type": "model",
+                    "model": "block/polished_tuff_tall_wedge"
+                }
+            },
+            {
+                "threshold": 821,
+                "model": {
+                    "type": "model",
+                    "model": "block/polished_tuff_tallest_wedge"
+                }
+            },
+            {
+                "threshold": 822,
+                "model": {
+                    "type": "model",
+                    "model": "block/polished_tuff_architrave_quarter"
+                }
+            },
+            {
+                "threshold": 823,
+                "model": {
+                    "type": "model",
+                    "model": "item/polished_tuff_architrave_bottom_quarter"
+                }
+            },
+            {
+                "threshold": 824,
+                "model": {
+                    "type": "model",
+                    "model": "block/polished_tuff_architrave_45"
+                }
+            },
+            {
+                "threshold": 825,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_tall_wedge"
+                }
+            },
+            {
+                "threshold": 826,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_tallest_wedge"
+                }
+            },
+            {
+                "threshold": 827,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_architrave_quarter"
+                }
+            },
+            {
+                "threshold": 828,
+                "model": {
+                    "type": "model",
+                    "model": "item/dark_gray_framing_architrave_bottom_quarter"
+                }
+            },
+            {
+                "threshold": 829,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_gray_framing_architrave_45"
+                }
+            },
+            {
+                "threshold": 830,
+                "model": {
+                    "type": "model",
+                    "model": "block/blue_sandstone_architrave_quarter"
+                }
+            },
+            {
+                "threshold": 831,
+                "model": {
+                    "type": "model",
+                    "model": "item/blue_sandstone_architrave_bottom_quarter"
+                }
+            },
+            {
+                "threshold": 832,
+                "model": {
+                    "type": "model",
+                    "model": "block/blue_sandstone_architrave_45"
+                }
+            },
+            {
+                "threshold": 833,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_tall_wedge"
+                }
+            },
+            {
+                "threshold": 834,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_tallest_wedge"
+                }
+            },
+            {
+                "threshold": 835,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_architrave_quarter"
+                }
+            },
+            {
+                "threshold": 836,
+                "model": {
+                    "type": "model",
+                    "model": "item/tan_framing_architrave_bottom_quarter"
+                }
+            },
+            {
+                "threshold": 837,
+                "model": {
+                    "type": "model",
+                    "model": "block/tan_framing_architrave_45"
+                }
+            },
+            {
+                "threshold": 838,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_tall_wedge"
+                }
+            },
+            {
+                "threshold": 839,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_tallest_wedge"
+                }
+            },
+            {
+                "threshold": 840,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_architrave_quarter"
+                }
+            },
+            {
+                "threshold": 841,
+                "model": {
+                    "type": "model",
+                    "model": "item/orange_framing_architrave_bottom_quarter"
+                }
+            },
+            {
+                "threshold": 842,
+                "model": {
+                    "type": "model",
+                    "model": "block/orange_framing_architrave_45"
+                }
+            },
+            {
+                "threshold": 843,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_diamond_pattern"
+                }
+            },
+            {
+                "threshold": 844,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_horizontal_diamond_pattern"
+                }
+            },
+            {
+                "threshold": 845,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_chevron_pattern"
+                }
+            },
+            {
+                "threshold": 846,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_zig_zag_pattern"
+                }
+            },
+            {
+                "threshold": 847,
+                "model": {
+                    "type": "model",
+                    "model": "block/brass_diamond_pattern"
+                }
+            },
+            {
+                "threshold": 848,
+                "model": {
+                    "type": "model",
+                    "model": "block/brass_horizontal_diamond_pattern"
+                }
+            },
+            {
+                "threshold": 849,
+                "model": {
+                    "type": "model",
+                    "model": "block/brass_chevron_pattern"
+                }
+            },
+            {
+                "threshold": 850,
+                "model": {
+                    "type": "model",
+                    "model": "block/brass_zig_zag_pattern"
+                }
+            },
+            {
+                "threshold": 851,
+                "model": {
+                    "type": "model",
+                    "model": "block/white_marble_trim_straight"
+                }
+            },
+            {
+                "threshold": 852,
+                "model": {
+                    "type": "model",
+                    "model": "block/white_marble_trim_diagonal"
+                }
+            },
+            {
+                "threshold": 853,
+                "model": {
+                    "type": "model",
+                    "model": "block/boulders_brown"
+                }
+            },
+            {
+                "threshold": 854,
+                "model": {
+                    "type": "model",
+                    "model": "block/boulders_big_brown"
+                }
+            },
+            {
+                "threshold": 855,
+                "model": {
+                    "type": "model",
+                    "model": "block/boulders_light_blue"
+                }
+            },
+            {
+                "threshold": 856,
+                "model": {
+                    "type": "model",
+                    "model": "block/boulders_big_light_blue"
+                }
             }
         ]
     }

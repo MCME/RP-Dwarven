@@ -1,0 +1,6 @@
+{
+  "parent": "block/tall_wedge_parent",
+  "textures": {
+    "side": "block/sandstone_composite"
+  }
+}

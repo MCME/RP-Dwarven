@@ -1,0 +1,7 @@
+{
+  "parent": "block/marble_trim_diagonal_parent",
+  "textures": {
+    "0": "block/magenta_terracotta",
+    "1": "block/magenta_terracotta2"
+  }
+}

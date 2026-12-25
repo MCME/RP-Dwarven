@@ -1,0 +1,8 @@
+{
+  "parent": "block/diagonal",
+  "textures": {
+    "bottom": "block/dark_gray_framing_wedge_side",
+    "side": "block/dark_gray_framing_wedge_top",
+    "particle": "block/dark_gray_framing"
+  }
+}

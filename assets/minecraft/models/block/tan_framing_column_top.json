@@ -1,0 +1,9 @@
+{
+  "parent": "block/pillar_top_tuff",
+  "textures": {
+    "2": "block/tan_framing",
+    "3": "block/tan_framing_pillar_end",
+    "4": "block/tan_framing_capital",
+    "particle": "block/tan_framing"
+  }
+}

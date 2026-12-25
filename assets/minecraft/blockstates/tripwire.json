@@ -459,42 +459,26 @@
     "powered=true,disarmed=true,attached=true,north=false,east=false,south=false,west=false": {
 	  "model": "block/unused_cross_0"
 	},
-    "powered=true,disarmed=true,attached=true,north=false,east=false,south=false,west=true": {
-	  "model": "block/unused_cross_0", "y":270
-	},
-    "powered=true,disarmed=true,attached=true,north=false,east=false,south=true,west=false": {
-	  "model": "block/unused_cross_0", "y":180
-	},
-    "powered=true,disarmed=true,attached=true,north=false,east=false,south=true,west=true": {
-	  "model": "block/unused_cross_0", "y":270
-	},
-    ",powered=true,disarmed=true,attached=true,north=false,east=true,south=false,west=false": {
-	  "model": "block/unused_cross_0", "y":90
-	},
+    "powered=true,disarmed=true,attached=true,north=false,east=false,south=false,west=true": { "model": "block/white_marble_trim_straight", "y": 90 },
+    "powered=true,disarmed=true,attached=true,north=false,east=false,south=true,west=false": { "model": "block/white_marble_trim_straight" },
+    "powered=true,disarmed=true,attached=true,north=false,east=false,south=true,west=true": { "model": "block/white_marble_trim_diagonal", "y": 270 },
+    "powered=true,disarmed=true,attached=true,north=false,east=true,south=false,west=false": { "model": "block/white_marble_trim_straight", "y": 270 },
     "powered=true,disarmed=true,attached=true,north=false,east=true,south=false,west=true": {
 	  "model": "block/unused_cross_0"
 	},
-	"powered=true,disarmed=true,attached=true,north=false,east=true,south=true,west=false": {
-	  "model": "block/unused_cross_0", "y":180
-	},
+	"powered=true,disarmed=true,attached=true,north=false,east=true,south=true,west=false": { "model": "block/white_marble_trim_diagonal", "y": 180 },
 	"powered=true,disarmed=true,attached=true,north=false,east=true,south=true,west=true": {
 	  "model": "block/unused_cross_0", "y":180
 	},
-	"powered=true,disarmed=true,attached=true,north=true,east=false,south=false,west=false": {
-	  "model": "block/unused_cross_0" 
-	},
-	"powered=true,disarmed=true,attached=true,north=true,east=false,south=false,west=true": {
-	  "model": "block/unused_cross_0" 
-	},
+	"powered=true,disarmed=true,attached=true,north=true,east=false,south=false,west=false": { "model": "block/white_marble_trim_straight", "y": 180 },
+	"powered=true,disarmed=true,attached=true,north=true,east=false,south=false,west=true": { "model": "block/white_marble_trim_diagonal" },
     "powered=true,disarmed=true,attached=true,north=true,east=false,south=true,west=false": {
 	  "model": "block/unused_cross_0"
 	},
     "powered=true,disarmed=true,attached=true,north=true,east=false,south=true,west=true": {
 	  "model": "block/unused_cross_0", "y":270
 	},
-    "powered=true,disarmed=true,attached=true,north=true,east=true,south=false,west=false": {
-	  "model": "block/unused_cross_0", "y":90
-	},
+    "powered=true,disarmed=true,attached=true,north=true,east=true,south=false,west=false": { "model": "block/white_marble_trim_diagonal", "y": 90 },
     "powered=true,disarmed=true,attached=true,north=true,east=true,south=false,west=true": {
 	  "model": "block/unused_cross_0" 
 	},

@@ -1,0 +1,7 @@
+{
+  "parent": "block/architrave_45_parent",
+  "textures": {
+    "3": "block/light_gray_framing",
+    "4": "block/light_gray_framing_pillar_1"
+  }
+}

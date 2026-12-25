@@ -1,0 +1,11 @@
+{
+  "parent": "block/boulders_2",
+  "textures": {
+    "stone": "block/cracked_deepslate_tiles_2",
+    "stone_1": "block/chiseled_deepslate_3",
+    "stone_2": "block/cracked_deepslate_tiles_8",
+    "stone_3": "block/cracked_deepslate_tiles_3",
+    "stone_4": "block/chiseled_deepslate_6",
+    "base": "block/cracked_deepslate_tiles_7"
+  }
+}

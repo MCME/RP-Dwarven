@@ -1,5 +1,7 @@
 {
-    "variants": {
-        "":  { "model": "block/unused_block" }
-    }
+  "variants": {
+    "axis=y": { "model": "block/dark_gray_framing_pillar_full_2" },
+    "axis=z": { "model": "block/dark_gray_framing_pillar_full_2", "x": 90 },
+    "axis=x": { "model": "block/dark_gray_framing_pillar_full_2", "x": 90, "y": 90 }
+  }
 }
