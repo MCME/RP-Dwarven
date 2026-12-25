@@ -1,0 +1,6 @@
+{
+  "parent": "block/wall_tall_straight_parent",
+  "textures": {
+    "wall": "block/light_gray_framing"
+  }
+}

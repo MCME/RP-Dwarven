@@ -676,6 +676,18 @@
                 "west": "none"
             },
             "apply": {
+                "model": "block/tan_framing_wall_tall"
+            }
+        },
+        {
+            "when": {
+                "east": "low",
+                "north": "tall",
+                "south": "tall",
+                "up": "false",
+                "west": "low"
+            },
+            "apply": {
                 "model": "block/tan_framing_architrave_45"
             }
         },
@@ -735,6 +747,20 @@
                 "east": "tall",
                 "north": "none",
                 "south": "none",
+                "up": "false",
+                "west": "tall"
+            },
+            "apply": {
+                "model": "block/tan_framing_wall_tall",
+                "y": 90,
+                "uvlock": true
+            }
+        },
+        {
+            "when": {
+                "east": "tall",
+                "north": "low",
+                "south": "low",
                 "up": "false",
                 "west": "tall"
             },
@@ -879,8 +905,19 @@
             "when": {
                 "OR": [
                     {
+                        "east": "none|low",
                         "north": "low",
                         "west": "tall"
+                    },
+                    {
+                        "north": "low",
+                        "south": "none|tall",
+                        "west": "tall"
+                    },
+                    {
+                        "north": "low",
+                        "west": "tall",
+                        "up": "true"
                     },
                     {
                         "east": "low|tall",
@@ -890,13 +927,39 @@
                     {
                         "east": "tall",
                         "north": "low",
+                        "south": "none|tall",
                         "west": "low|tall"
+                    },
+                    {
+                        "east": "tall",
+                        "north": "low",
+                        "west": "low"
+                    },
+                    {
+                        "east": "tall",
+                        "north": "low",
+                        "west": "low|tall",
+                        "up": "true"
+                    },
+                    {
+                        "east": "none",
+                        "north": "low",
+                        "south": "low|tall",
+                        "west": "none|tall",
+                        "up": "false"
+                    },
+                    {
+                        "east": "none|tall",
+                        "north": "low",
+                        "south": "tall",
+                        "west": "none|tall",
+                        "up": "false"
                     },
                     {
                         "east": "none|tall",
                         "north": "low",
                         "south": "low|tall",
-                        "west": "none|tall",
+                        "west": "none",
                         "up": "false"
                     },
                     {
@@ -951,7 +1014,18 @@
                 "OR": [
                     {
                         "east": "low",
-                        "north": "tall"
+                        "north": "tall",
+                        "south": "none|low"
+                    },
+                    {
+                        "east": "low",
+                        "north": "tall",
+                        "west": "none|tall"
+                    },
+                    {
+                        "east": "low",
+                        "north": "tall",
+                        "up": "true"
                     },
                     {
                         "east": "low",
@@ -960,8 +1034,15 @@
                     },
                     {
                         "east": "low",
+                        "north": "none|low",
                         "south": "tall",
                         "west": "low|tall"
+                    },
+                    {
+                        "east": "low",
+                        "south": "tall",
+                        "west": "low|tall",
+                        "up": "true"
                     },
                     {
                         "east": "low",
@@ -986,9 +1067,23 @@
                     },
                     {
                         "east": "low",
-                        "north": "none|tall",
+                        "north": "none",
                         "south": "none|tall",
                         "west": "low|tall",
+                        "up": "false"
+                    },
+                    {
+                        "east": "low",
+                        "north": "none|tall",
+                        "south": "none",
+                        "west": "low|tall",
+                        "up": "false"
+                    },
+                    {
+                        "east": "low",
+                        "north": "none|tall",
+                        "south": "none|tall",
+                        "west": "tall",
                         "up": "false"
                     },
                     {
@@ -1018,12 +1113,35 @@
                 "OR": [
                     {
                         "east": "tall",
+                        "north": "none|tall",
                         "south": "low"
+                    },
+                    {
+                        "east": "tall",
+                        "south": "low",
+                        "west": "none|low"
+                    },
+                    {
+                        "east": "tall",
+                        "south": "low",
+                        "up": "true"
+                    },
+                    {
+                        "east": "none|low",
+                        "north": "low|tall",
+                        "south": "low",
+                        "west": "tall"
+                    },
+                    {
+                        "north": "tall",
+                        "south": "low",
+                        "west": "tall"
                     },
                     {
                         "north": "low|tall",
                         "south": "low",
-                        "west": "tall"
+                        "west": "tall",
+                        "up": "true"
                     },
                     {
                         "north": "tall",
@@ -1059,10 +1177,17 @@
                         "up": "true"
                     },
                     {
-                        "east": "none|tall",
+                        "east": "none",
                         "north": "low|tall",
                         "south": "low",
                         "west": "none|tall",
+                        "up": "false"
+                    },
+                    {
+                        "east": "none|tall",
+                        "north": "low|tall",
+                        "south": "low",
+                        "west": "none",
                         "up": "false"
                     },
                     {
@@ -1084,13 +1209,36 @@
             "when": {
                 "OR": [
                     {
+                        "east": "none|tall",
                         "south": "tall",
+                        "west": "low"
+                    },
+                    {
+                        "north": "none|low",
+                        "south": "tall",
+                        "west": "low"
+                    },
+                    {
+                        "south": "tall",
+                        "west": "low",
+                        "up": "true"
+                    },
+                    {
+                        "east": "tall",
+                        "north": "tall",
                         "west": "low"
                     },
                     {
                         "east": "low|tall",
                         "north": "tall",
+                        "south": "none|low",
                         "west": "low"
+                    },
+                    {
+                        "east": "low|tall",
+                        "north": "tall",
+                        "west": "low",
+                        "up": "true"
                     },
                     {
                         "east": "tall",
@@ -1127,8 +1275,15 @@
                     },
                     {
                         "east": "low|tall",
-                        "north": "none|tall",
+                        "north": "none",
                         "south": "none|tall",
+                        "west": "low",
+                        "up": "false"
+                    },
+                    {
+                        "east": "low|tall",
+                        "north": "none|tall",
+                        "south": "none",
                         "west": "low",
                         "up": "false"
                     },
@@ -1152,7 +1307,18 @@
                 "OR": [
                     {
                         "east": "low",
-                        "north": "tall"
+                        "north": "tall",
+                        "south": "none|low"
+                    },
+                    {
+                        "east": "low",
+                        "north": "tall",
+                        "west": "none|tall"
+                    },
+                    {
+                        "east": "low",
+                        "north": "tall",
+                        "up": "true"
                     },
                     {
                         "north": "tall",
@@ -1166,8 +1332,14 @@
                         "up": "false"
                     },
                     {
+                        "east": "tall",
+                        "north": "tall",
+                        "west": "low"
+                    },
+                    {
                         "east": "low|tall",
                         "north": "tall",
+                        "south": "none|low",
                         "west": "low"
                     },
                     {
@@ -1176,8 +1348,14 @@
                         "up": "true"
                     },
                     {
+                        "east": "none|tall",
                         "north": "tall",
                         "south": "low|tall",
+                        "west": "low"
+                    },
+                    {
+                        "north": "tall",
+                        "south": "low",
                         "west": "low"
                     },
                     {
@@ -1193,10 +1371,22 @@
                         "up": "true"
                     },
                     {
-                        "east": "low|tall",
+                        "east": "tall",
                         "north": "tall",
                         "south": "low|tall",
                         "west": "low|tall"
+                    },
+                    {
+                        "east": "low|tall",
+                        "north": "tall",
+                        "south": "low",
+                        "west": "low|tall"
+                    },
+                    {
+                        "east": "low|tall",
+                        "north": "tall",
+                        "south": "low|tall",
+                        "west": "tall"
                     }
                 ]
             },
@@ -1210,7 +1400,18 @@
                 "OR": [
                     {
                         "east": "tall",
+                        "north": "none|tall",
                         "south": "low"
+                    },
+                    {
+                        "east": "tall",
+                        "south": "low",
+                        "west": "none|low"
+                    },
+                    {
+                        "east": "tall",
+                        "south": "low",
+                        "up": "true"
                     },
                     {
                         "east": "tall",
@@ -1226,7 +1427,13 @@
                     {
                         "east": "tall",
                         "north": "low",
-                        "south": "low|tall"
+                        "south": "tall"
+                    },
+                    {
+                        "east": "tall",
+                        "north": "low",
+                        "south": "low|tall",
+                        "west": "none|low"
                     },
                     {
                         "east": "tall",
@@ -1247,14 +1454,32 @@
                     },
                     {
                         "east": "tall",
-                        "north": "low|tall",
+                        "north": "tall",
                         "south": "low|tall",
                         "west": "low|tall"
                     },
                     {
                         "east": "tall",
-                        "north": "low",
+                        "north": "low|tall",
+                        "south": "tall",
                         "west": "low|tall"
+                    },
+                    {
+                        "east": "tall",
+                        "north": "low|tall",
+                        "south": "low|tall",
+                        "west": "low"
+                    },
+                    {
+                        "east": "tall",
+                        "north": "low",
+                        "south": "none|tall",
+                        "west": "low|tall"
+                    },
+                    {
+                        "east": "tall",
+                        "north": "low",
+                        "west": "low"
                     }
                 ]
             },
@@ -1268,8 +1493,19 @@
             "when": {
                 "OR": [
                     {
+                        "east": "none|tall",
                         "south": "tall",
                         "west": "low"
+                    },
+                    {
+                        "north": "none|low",
+                        "south": "tall",
+                        "west": "low"
+                    },
+                    {
+                        "south": "tall",
+                        "west": "low",
+                        "up": "true"
                     },
                     {
                         "east": "low|tall",
@@ -1284,8 +1520,14 @@
                     },
                     {
                         "east": "low",
+                        "north": "none|low",
                         "south": "tall",
                         "west": "low|tall"
+                    },
+                    {
+                        "east": "low",
+                        "south": "tall",
+                        "west": "tall"
                     },
                     {
                         "north": "low|tall",
@@ -1305,15 +1547,33 @@
                         "up": "true"
                     },
                     {
-                        "east": "low|tall",
+                        "east": "tall",
                         "north": "low|tall",
                         "south": "tall",
                         "west": "low|tall"
                     },
                     {
+                        "east": "low|tall",
+                        "north": "low",
+                        "south": "tall",
+                        "west": "low|tall"
+                    },
+                    {
+                        "east": "low|tall",
+                        "north": "low|tall",
+                        "south": "tall",
+                        "west": "tall"
+                    },
+                    {
+                        "east": "low",
+                        "north": "low",
+                        "south": "tall"
+                    },
+                    {
                         "east": "low",
                         "north": "low|tall",
-                        "south": "tall"
+                        "south": "tall",
+                        "west": "none|tall"
                     }
                 ]
             },
@@ -1327,8 +1587,19 @@
             "when": {
                 "OR": [
                     {
+                        "east": "none|low",
                         "north": "low",
                         "west": "tall"
+                    },
+                    {
+                        "north": "low",
+                        "south": "none|tall",
+                        "west": "tall"
+                    },
+                    {
+                        "north": "low",
+                        "west": "tall",
+                        "up": "true"
                     },
                     {
                         "east": "low|tall",
@@ -1342,7 +1613,13 @@
                         "up": "false"
                     },
                     {
+                        "east": "none|low",
                         "north": "low|tall",
+                        "south": "low",
+                        "west": "tall"
+                    },
+                    {
+                        "north": "tall",
                         "south": "low",
                         "west": "tall"
                     },
@@ -1359,14 +1636,32 @@
                         "up": "true"
                     },
                     {
-                        "east": "low|tall",
+                        "east": "low",
                         "south": "low",
                         "west": "tall"
                     },
                     {
                         "east": "low|tall",
+                        "north": "none|tall",
+                        "south": "low",
+                        "west": "tall"
+                    },
+                    {
+                        "east": "low",
                         "north": "low|tall",
                         "south": "low|tall",
+                        "west": "tall"
+                    },
+                    {
+                        "east": "low|tall",
+                        "north": "tall",
+                        "south": "low|tall",
+                        "west": "tall"
+                    },
+                    {
+                        "east": "low|tall",
+                        "north": "low|tall",
+                        "south": "tall",
                         "west": "tall"
                     },
                     {
