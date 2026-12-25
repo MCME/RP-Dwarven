@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "particle": "block/dark_zig_zag_pattern",
+    "down": "block/dark_zig_zag_pattern_down",
+    "up": "block/dark_zig_zag_pattern_up",
+    "north": "block/dark_zig_zag_pattern",
+    "east": "block/dark_zig_zag_pattern",
+    "south": "block/dark_zig_zag_pattern",
+    "west": "block/dark_zig_zag_pattern"
+  }
+}

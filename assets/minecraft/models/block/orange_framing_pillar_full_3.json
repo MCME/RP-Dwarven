@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "block/orange_framing_pillar_end",
+    "side": "block/orange_framing_pillar_3"
+  }
+}

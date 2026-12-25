@@ -1,0 +1,6 @@
+{
+  "parent": "block/diagonal_wedge",
+  "textures": {
+    "side": "block/dark_gray_framing"
+  }
+}

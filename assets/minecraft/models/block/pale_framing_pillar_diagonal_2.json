@@ -1,0 +1,8 @@
+{
+  "parent": "block/deco_ne",
+  "textures": {
+    "base": "block/pale_framing_2",
+    "top": "block/pale_framing_2",
+    "particle": "block/pale_framing_2"
+  }
+}

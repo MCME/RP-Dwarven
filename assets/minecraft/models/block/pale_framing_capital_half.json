@@ -1,0 +1,9 @@
+{
+  "parent": "block/pillar_top_tuff_half",
+  "textures": {
+    "2": "block/pale_framing",
+    "3": "block/pale_framing_pillar_end",
+    "4": "block/pale_framing_capital",
+    "particle": "block/pale_framing_pillar_end"
+  }
+}

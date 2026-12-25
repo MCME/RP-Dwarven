@@ -1,9 +1,9 @@
 {
   "variants": {
-    "north=false,east=false,south=false,west=false,up=false,down=false": {"model": "block/unused_block"},
-    "north=false,east=false,south=false,west=false,up=false,down=true": {"model": "block/unused_block"},
-    "north=false,east=false,south=false,west=false,up=true,down=false": {"model": "block/unused_block"},
-    "north=false,east=false,south=false,west=false,up=true,down=true": {"model": "block/unused_block"},
+    "north=false,east=false,south=false,west=false,up=false,down=false": [{"model": "block/brass_zig_zag_pattern"}, {"model": "block/brass_zig_zag_pattern_2"}, {"model": "block/brass_zig_zag_pattern_3"}],
+    "north=false,east=false,south=false,west=false,up=false,down=true": [{"model": "block/brass_chevron_pattern"}, {"model": "block/brass_chevron_pattern_2"}, {"model": "block/brass_chevron_pattern_3"}],
+    "north=false,east=false,south=false,west=false,up=true,down=false": [{"model": "block/brass_horizontal_diamond_pattern"}, {"model": "block/brass_horizontal_diamond_pattern_2"}, {"model": "block/brass_horizontal_diamond_pattern_3"}],
+    "north=false,east=false,south=false,west=false,up=true,down=true": [{"model": "block/brass_diamond_pattern"}, {"model": "block/brass_diamond_pattern_2"}, {"model": "block/brass_diamond_pattern_3"}],
     "north=false,east=false,south=false,west=true,up=false,down=false": {"model": "block/unused_block"},
     "north=false,east=false,south=false,west=true,up=false,down=true": {"model": "block/unused_block"},
     "north=false,east=false,south=false,west=true,up=true,down=false": {"model": "block/unused_block"},
@@ -65,9 +65,9 @@
     { "model": "block/brown_mushroom_block_nesud_3"},
     { "model": "block/brown_mushroom_block_nesud_4"}
 	],
-    "north=true,east=true,south=true,west=true,up=false,down=false": {"model": "block/unused_block"},
-    "north=true,east=true,south=true,west=true,up=false,down=true": {"model": "block/unused_block"},
-    "north=true,east=true,south=true,west=true,up=true,down=false": {"model": "block/unused_block"},
-    "north=true,east=true,south=true,west=true,up=true,down=true": {"model": "block/unused_block"}
+    "north=true,east=true,south=true,west=true,up=false,down=false": [{"model": "block/dark_zig_zag_pattern"}, {"model": "block/dark_zig_zag_pattern_2"}, {"model": "block/dark_zig_zag_pattern_3"}],
+    "north=true,east=true,south=true,west=true,up=false,down=true": [{"model": "block/dark_chevron_pattern"}, {"model": "block/dark_chevron_pattern_2"}, {"model": "block/dark_chevron_pattern_3"}],
+    "north=true,east=true,south=true,west=true,up=true,down=false": [{"model": "block/dark_horizontal_diamond_pattern"}, {"model": "block/dark_horizontal_diamond_pattern_2"}, {"model": "block/dark_horizontal_diamond_pattern_3"}],
+    "north=true,east=true,south=true,west=true,up=true,down=true": [{"model": "block/dark_diamond_pattern"}, {"model": "block/dark_diamond_pattern_2"}, {"model": "block/dark_diamond_pattern_3"}]
   }
 }

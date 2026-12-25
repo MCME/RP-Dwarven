@@ -1,0 +1,6 @@
+{
+  "parent": "block/tall_wedge_parent",
+  "textures": {
+    "side": "block/light_gray_framing_composite"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/rim_tuff",
+  "textures": {
+    "2": "block/pale_framing",
+    "4": "block/pale_framing_capital",
+    "particle": "block/pale_framing"
+  }
+}

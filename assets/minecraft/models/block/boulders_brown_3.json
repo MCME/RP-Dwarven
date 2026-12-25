@@ -1,0 +1,12 @@
+{
+  "parent": "block/boulders_3",
+  "textures": {
+    "stone": "block/granite2",
+    "stone_1": "block/white_concrete_3",
+    "stone_2": "block/granite",
+    "stone_3": "block/white_concrete_4",
+    "stone_4": "block/granite1",
+    "stone_5": "block/white_concrete",
+    "base": "block/granite2"
+  }
+}

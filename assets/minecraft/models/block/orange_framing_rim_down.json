@@ -1,0 +1,8 @@
+{
+  "parent": "block/rim_tuff_down",
+  "textures": {
+    "2": "block/orange_framing",
+    "4": "block/orange_framing_capital",
+    "particle": "block/orange_framing"
+  }
+}

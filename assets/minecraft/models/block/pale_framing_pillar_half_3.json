@@ -1,0 +1,8 @@
+{
+  "parent": "block/vertical_slab",
+  "textures": {
+    "bottom": "block/pale_framing_pillar_end",
+    "top": "block/pale_framing_pillar_end",
+    "side": "block/pale_framing_pillar_3"
+  }
+}

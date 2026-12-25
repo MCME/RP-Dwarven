@@ -1,0 +1,9 @@
+{
+  "parent": "block/pillar_top_tuff",
+  "textures": {
+    "2": "block/orange_framing",
+    "3": "block/orange_framing_pillar_end",
+    "4": "block/orange_framing_capital",
+    "particle": "block/orange_framing"
+  }
+}
