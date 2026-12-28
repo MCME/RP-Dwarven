@@ -1,0 +1,131 @@
+{
+  "multipart": [
+    { "when": { "north": "true", "east": "false", "south": "false", "west": "false", "down": "false", "up": "false" },
+      "apply": [
+        { "model": "block/skulls" },
+        { "model": "block/skulls_2" },
+        { "model": "block/skulls_3" }
+      ] },
+    { "when": { "north": "false", "east": "true", "south": "false", "west": "false", "down": "false", "up": "false" },
+      "apply": [
+        { "model": "block/skulls", "y": 90 },
+        { "model": "block/skulls_2", "y": 90 },
+        { "model": "block/skulls_3", "y": 90 }
+      ] },
+    { "when": { "north": "false", "east": "false", "south": "true", "west": "false", "down": "false", "up": "false" },
+      "apply": [
+        { "model": "block/skulls", "y": 180 },
+        { "model": "block/skulls_2", "y": 180 },
+        { "model": "block/skulls_3", "y": 180 }
+      ] },
+    { "when": { "north": "false", "east": "false", "south": "false", "west": "true", "down": "false", "up": "false" },
+      "apply": [
+        { "model": "block/skulls", "y": 270 },
+        { "model": "block/skulls_2", "y": 270 },
+        { "model": "block/skulls_3", "y": 270 }
+      ] },
+    { "when": { "north": "true", "east": "false", "south": "false", "west": "false", "down": "true", "up": "false" },
+      "apply": [
+        { "model": "block/skulls_full" },
+        { "model": "block/skulls_full_2" },
+        { "model": "block/skulls_full_3" }
+      ] },
+    { "when": { "north": "false", "east": "true", "south": "false", "west": "false", "down": "true", "up": "false" },
+      "apply": [
+        { "model": "block/skulls_full", "y": 90 },
+        { "model": "block/skulls_full_2", "y": 90 },
+        { "model": "block/skulls_full_3", "y": 90 }
+      ] },
+    { "when": { "north": "false", "east": "false", "south": "true", "west": "false", "down": "true", "up": "false" },
+      "apply": [
+        { "model": "block/skulls_full", "y": 180 },
+        { "model": "block/skulls_full_2", "y": 180 },
+        { "model": "block/skulls_full_3", "y": 180 }
+      ] },
+    { "when": { "north": "false", "east": "false", "south": "false", "west": "true", "down": "true", "up": "false" },
+      "apply": [
+        { "model": "block/skulls_full", "y": 270 },
+        { "model": "block/skulls_full_2", "y": 270 },
+        { "model": "block/skulls_full_3", "y": 270 }
+      ] },
+    { "when": { "north": "true", "east": "false", "south": "false", "west": "false", "down": "true", "up": "true" },
+      "apply": [
+        { "model": "block/skeleton_lying_down_slope" },
+        { "model": "block/skeleton_lying_down_slope_2" },
+        { "model": "block/skeleton_lying_down_slope_3" }
+      ] },
+    { "when": { "north": "false", "east": "true", "south": "false", "west": "false", "down": "true", "up": "true" },
+      "apply": [
+        { "model": "block/skeleton_lying_down_slope", "y": 90 },
+        { "model": "block/skeleton_lying_down_slope_2", "y": 90 },
+        { "model": "block/skeleton_lying_down_slope_3", "y": 90 }
+      ] },
+    { "when": { "north": "false", "east": "false", "south": "true", "west": "false", "down": "true", "up": "true" },
+      "apply": [
+        { "model": "block/skeleton_lying_down_slope", "y": 180 },
+        { "model": "block/skeleton_lying_down_slope_2", "y": 180 },
+        { "model": "block/skeleton_lying_down_slope_3", "y": 180 }
+      ] },
+    { "when": { "north": "false", "east": "false", "south": "false", "west": "true", "down": "true", "up": "true" },
+      "apply": [
+        { "model": "block/skeleton_lying_down_slope", "y": 270 },
+        { "model": "block/skeleton_lying_down_slope_2", "y": 270 },
+        { "model": "block/skeleton_lying_down_slope_3", "y": 270 }
+      ] },
+    { "when": { "OR": [
+        { "north": "true", "east": "true" },
+        { "north": "true", "south": "true" },
+        { "north": "true", "west": "true" },
+        { "north": "true", "up": "true", "down": "false" },
+        { "north": "false", "east": "false", "south": "false", "west": "false", "down": "false", "up": "false" }
+      ] },
+      "apply": { "model": "minecraft:block/sculk_vein" } },
+    { "when": { "OR": [
+        { "east": "true", "north": "true" },
+        { "east": "true", "south": "true" },
+        { "east": "true", "west": "true" },
+        { "east": "true", "up": "true", "down": "false" },
+        { "north": "false", "east": "false", "south": "false", "west": "false", "down": "false", "up": "false" }
+      ] },
+      "apply": { "model": "minecraft:block/sculk_vein", "uvlock": true, "y": 90 } },
+    { "when": { "OR": [
+        { "south": "true", "north": "true" },
+        { "south": "true", "east": "true" },
+        { "south": "true", "west": "true" },
+        { "south": "true", "up": "true", "down": "false" },
+        { "north": "false", "east": "false", "south": "false", "west": "false", "down": "false", "up": "false" }
+      ] },
+      "apply": { "model": "minecraft:block/sculk_vein", "uvlock": true, "y": 180 } },
+    { "when": { "OR": [
+        { "west": "true", "north": "true" },
+        { "west": "true", "east": "true" },
+        { "west": "true", "south": "true" },
+        { "west": "true", "up": "true", "down": "false" },
+        { "north": "false", "east": "false", "south": "false", "west": "false", "down": "false", "up": "false" }
+      ] },
+      "apply": { "model": "minecraft:block/sculk_vein", "uvlock": true, "y": 270 } },
+    { "when": { "OR": [
+        { "up": "true", "north": "true", "east": "true" },
+        { "up": "true", "north": "true", "south": "true" },
+        { "up": "true", "north": "true", "west": "true" },
+        { "up": "true", "east": "true", "south": "true" },
+        { "up": "true", "east": "true", "west": "true" },
+        { "up": "true", "south": "true", "west": "true" },
+        { "up": "true", "north": "false", "east": "false", "south": "false", "west": "false" },
+        { "up": "true", "down": "false" },
+        { "north": "false", "east": "false", "south": "false", "west": "false", "down": "false", "up": "false" }
+      ] },
+      "apply": { "model": "minecraft:block/sculk_vein", "uvlock": true, "x": 270 } },
+    { "when": { "OR": [
+        { "down": "true", "north": "true", "east": "true" },
+        { "down": "true", "north": "true", "south": "true" },
+        { "down": "true", "north": "true", "west": "true" },
+        { "down": "true", "east": "true", "south": "true" },
+        { "down": "true", "east": "true", "west": "true" },
+        { "down": "true", "south": "true", "west": "true" },
+        { "down": "true", "north": "false", "east": "false", "south": "false", "west": "false" },
+        { "north": "false", "east": "false", "south": "false", "west": "false", "down": "false", "up": "false" }
+      ] },
+      "apply": { "model": "minecraft:block/sculk_vein", "uvlock": true, "x": 90 } }
+  ]
+}

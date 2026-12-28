@@ -5949,6 +5949,48 @@
                     "type": "model",
                     "model": "block/boulders_big_light_blue"
                 }
+            },
+            {
+                "threshold": 857,
+                "model": {
+                    "type": "model",
+                    "model": "block/skulls"
+                }
+            },
+            {
+                "threshold": 858,
+                "model": {
+                    "type": "model",
+                    "model": "block/skulls_full"
+                }
+            },
+            {
+                "threshold": 859,
+                "model": {
+                    "type": "model",
+                    "model": "block/skulls_ground"
+                }
+            },
+            {
+                "threshold": 860,
+                "model": {
+                    "type": "model",
+                    "model": "block/skeleton_sitting"
+                }
+            },
+            {
+                "threshold": 861,
+                "model": {
+                    "type": "model",
+                    "model": "block/skeleton_lying_down"
+                }
+            },
+            {
+                "threshold": 862,
+                "model": {
+                    "type": "model",
+                    "model": "block/skeleton_lying_down_slope_3"
+                }
             }
         ]
     }
