@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "": [
+      { "model": "block/polished_blackstone" },
+      { "model": "block/polished_blackstone_2" },
+      { "model": "block/polished_blackstone_3" },
+      { "model": "block/polished_blackstone_4" },
+      { "model": "block/polished_blackstone_5" },
+      { "model": "block/polished_blackstone_6" },
+      { "model": "block/polished_blackstone_7" },
+      { "model": "block/polished_blackstone_8" }
+    ]
+  }
+}

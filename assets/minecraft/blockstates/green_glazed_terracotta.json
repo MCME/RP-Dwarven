@@ -1,8 +1,9 @@
 {
   "variants": {
-    "facing=south": { "model": "block/unused_block" },
-    "facing=west": { "model": "block/unused_block" },
-    "facing=north": { "model": "block/unused_block" },
-    "facing=east": { "model": "block/unused_block" }
+    "": [
+      { "model": "block/green_glazed_terracotta" },
+      { "model": "block/green_glazed_terracotta_2" },
+      { "model": "block/green_glazed_terracotta_3" }
+    ]
   }
 }

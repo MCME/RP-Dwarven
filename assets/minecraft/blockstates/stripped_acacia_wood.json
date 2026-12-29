@@ -1,7 +1,9 @@
 {
   "variants": {
-    "axis=y": { "model": "block/unused_block" },
-    "axis=z": { "model": "block/unused_block" },
-    "axis=x": { "model": "block/unused_block" }
+    "": [
+      { "model": "block/stripped_acacia_wood" },
+      { "model": "block/stripped_acacia_wood_2" },
+      { "model": "block/stripped_acacia_wood_3" }
+    ]
   }
 }

@@ -1,5 +1,9 @@
 {
   "variants": {
-    "": {"model": "block/unused_block"}
+    "": [
+      { "model": "block/smooth_red_sandstone" },
+      { "model": "block/smooth_red_sandstone_2" },
+      { "model": "block/smooth_red_sandstone_3" }
+    ]
   }
 }

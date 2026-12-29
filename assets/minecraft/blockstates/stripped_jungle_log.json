@@ -1,5 +1,9 @@
 {
-    "variants": {
-        "":  { "model": "block/unused_block" }
-    }
+  "variants": {
+    "": [
+      { "model": "block/stripped_jungle_log" },
+      { "model": "block/stripped_jungle_log_2" },
+      { "model": "block/stripped_jungle_log_3" }
+    ]
+  }
 }
