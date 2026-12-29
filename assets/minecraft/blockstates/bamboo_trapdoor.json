@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "open=true": { "model": "block/unused_cross_0" },
+    "open=false,powered=false,half=bottom": [ { "model": "block/marble_yellow_slab" }, { "model": "block/marble_yellow_slab_2" }, { "model": "block/marble_yellow_slab_3" }, { "model": "block/marble_yellow_slab_4" } ],
+    "open=false,powered=false,half=top": [ { "model": "block/marble_yellow_slab", "x": 180 }, { "model": "block/marble_yellow_slab_2", "x": 180 }, { "model": "block/marble_yellow_slab_3", "x": 180 }, { "model": "block/marble_yellow_slab_4", "x": 180 } ],
+    "open=false,powered=true,half=bottom": [ { "model": "block/marble_pink_slab" }, { "model": "block/marble_pink_slab_2" }, { "model": "block/marble_pink_slab_3" }, { "model": "block/marble_pink_slab_4" } ],
+    "open=false,powered=true,half=top": [ { "model": "block/marble_pink_slab", "x": 180 }, { "model": "block/marble_pink_slab_2", "x": 180 }, { "model": "block/marble_pink_slab_3", "x": 180 }, { "model": "block/marble_pink_slab_4", "x": 180 } ]
+  }
+}

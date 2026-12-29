@@ -1,0 +1,8 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "bottom": "block/light_blue_terracotta1",
+    "top": "block/light_blue_terracotta1",
+    "side": "block/light_blue_terracotta1"
+  }
+}

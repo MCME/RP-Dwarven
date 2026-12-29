@@ -4927,6 +4927,174 @@
                     "type": "model",
                     "model": "block/lantern_s"
                 }
+            },
+            {
+                "threshold": 704,
+                "model": {
+                    "type": "model",
+                    "model": "block/green_v_stair_trace"
+                }
+            },
+            {
+                "threshold": 705,
+                "model": {
+                    "type": "model",
+                    "model": "block/gold_item_15"
+                }
+            },
+            {
+                "threshold": 706,
+                "model": {
+                    "type": "model",
+                    "model": "block/gold_item"
+                }
+            },
+            {
+                "threshold": 707,
+                "model": {
+                    "type": "model",
+                    "model": "block/gold_item_8"
+                }
+            },
+            {
+                "threshold": 708,
+                "model": {
+                    "type": "model",
+                    "model": "block/gold_item_12"
+                }
+            },
+            {
+                "threshold": 709,
+                "model": {
+                    "type": "model",
+                    "model": "block/gold_item_13"
+                }
+            },
+            {
+                "threshold": 710,
+                "model": {
+                    "type": "model",
+                    "model": "block/gold_item_7"
+                }
+            },
+            {
+                "threshold": 711,
+                "model": {
+                    "type": "model",
+                    "model": "block/gold_item_9"
+                }
+            },
+            {
+                "threshold": 712,
+                "model": {
+                    "type": "model",
+                    "model": "block/gold_item_5"
+                }
+            },
+            {
+                "threshold": 713,
+                "model": {
+                    "type": "model",
+                    "model": "block/marble_yellow_slab"
+                }
+            },
+            {
+                "threshold": 714,
+                "model": {
+                    "type": "model",
+                    "model": "block/marble_yellow_v_slab"
+                }
+            },
+            {
+                "threshold": 715,
+                "model": {
+                    "type": "model",
+                    "model": "block/marble_yellow_v_stair"
+                }
+            },
+            {
+                "threshold": 716,
+                "model": {
+                    "type": "model",
+                    "model": "block/marble_pink_slab"
+                }
+            },
+            {
+                "threshold": 717,
+                "model": {
+                    "type": "model",
+                    "model": "block/marble_pink_v_slab"
+                }
+            },
+            {
+                "threshold": 718,
+                "model": {
+                    "type": "model",
+                    "model": "block/marble_pink_v_stair"
+                }
+            },
+            {
+                "threshold": 719,
+                "model": {
+                    "type": "model",
+                    "model": "block/marble_white_slab"
+                }
+            },
+            {
+                "threshold": 720,
+                "model": {
+                    "type": "model",
+                    "model": "block/marble_white_v_slab"
+                }
+            },
+            {
+                "threshold": 721,
+                "model": {
+                    "type": "model",
+                    "model": "block/marble_white_v_stair"
+                }
+            },
+            {
+                "threshold": 722,
+                "model": {
+                    "type": "model",
+                    "model": "block/marble_green_slab"
+                }
+            },
+            {
+                "threshold": 723,
+                "model": {
+                    "type": "model",
+                    "model": "block/marble_green_v_slab"
+                }
+            },
+            {
+                "threshold": 724,
+                "model": {
+                    "type": "model",
+                    "model": "block/marble_green_v_stair"
+                }
+            },
+            {
+                "threshold": 725,
+                "model": {
+                    "type": "model",
+                    "model": "block/marble_aqua_slab"
+                }
+            },
+            {
+                "threshold": 726,
+                "model": {
+                    "type": "model",
+                    "model": "block/marble_aqua_v_slab"
+                }
+            },
+            {
+                "threshold": 727,
+                "model": {
+                    "type": "model",
+                    "model": "block/marble_aqua_v_stair"
+                }
             }
         ]
     }
