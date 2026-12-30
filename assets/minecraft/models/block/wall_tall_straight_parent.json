@@ -9,8 +9,8 @@
       "faces": {
         "down": { "texture": "#wall", "cullface": "down" },
         "up": { "texture": "#wall", "cullface": "up" },
-        "north": { "texture": "#wall", "cullface": "north" },
-        "south": { "texture": "#wall", "cullface": "south" },
+        "north": { "texture": "#wall" },
+        "south": { "texture": "#wall" },
         "west": { "texture": "#wall" },
         "east": { "texture": "#wall" }
       }

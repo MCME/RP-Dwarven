@@ -5991,6 +5991,41 @@
                     "type": "model",
                     "model": "block/skeleton_lying_down_slope_3"
                 }
+            },
+            {
+                "threshold": 863,
+                "model": {
+                    "type": "model",
+                    "model": "block/weathered_black_stone_v_slab"
+                }
+            },
+            {
+                "threshold": 864,
+                "model": {
+                    "type": "model",
+                    "model": "block/weathered_black_stone_v_stair"
+                }
+            },
+            {
+                "threshold": 865,
+                "model": {
+                    "type": "model",
+                    "model": "block/black_stone_runes"
+                }
+            },
+            {
+                "threshold": 866,
+                "model": {
+                    "type": "model",
+                    "model": "block/black_stone_runes_band"
+                }
+            },
+            {
+                "threshold": 867,
+                "model": {
+                    "type": "model",
+                    "model": "block/black_stone_runes_double"
+                }
             }
         ]
     }

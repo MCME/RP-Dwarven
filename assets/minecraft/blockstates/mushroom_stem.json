@@ -1,9 +1,9 @@
 {
   "variants": {
     "north=true,east=true,south=true,west=true,up=true,down=true": { "model": "block/unused_block" },
-    "north=true,east=true,south=true,west=true,up=true,down=false": { "model": "block/unused_block" },
-    "north=true,east=true,south=true,west=true,up=false,down=true": { "model": "block/unused_block" },
-    "north=true,east=true,south=true,west=true,up=false,down=false": { "model": "block/unused_block" },
+    "north=true,east=true,south=true,west=true,up=true,down=false": [ { "model": "block/black_stone_runes" }, { "model": "block/black_stone_runes_2" }, { "model": "block/black_stone_runes_3" }, { "model": "block/black_stone_runes_4" } ],
+    "north=true,east=true,south=true,west=true,up=false,down=true": [ { "model": "block/black_stone_runes_band" }, { "model": "block/black_stone_runes_band_2" }, { "model": "block/black_stone_runes_band_3" }, { "model": "block/black_stone_runes_band_4" } ],
+    "north=true,east=true,south=true,west=true,up=false,down=false": [ { "model": "block/black_stone_runes_double" }, { "model": "block/black_stone_runes_double_2" }, { "model": "block/black_stone_runes_double_3" }, { "model": "block/black_stone_runes_double_4" } ],
     "north=true,east=true,south=true,west=false,up=true,down=true": { "model": "block/unused_block" },
     "north=true,east=true,south=true,west=false,up=true,down=false": { "model": "block/unused_block" },
     "north=true,east=true,south=true,west=false,up=false,down=true": { "model": "block/unused_block" },

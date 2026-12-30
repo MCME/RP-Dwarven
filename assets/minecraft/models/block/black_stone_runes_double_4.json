@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "block/purpur_block_4",
+    "side": "block/black_stone_runes_double_4"
+  }
+}

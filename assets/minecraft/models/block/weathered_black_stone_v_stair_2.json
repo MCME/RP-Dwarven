@@ -1,0 +1,6 @@
+{
+  "parent": "block/side_stairs",
+  "textures": {
+    "side": "block/weathered_black_stone_2"
+  }
+}
